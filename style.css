@@ -1,0 +1,127 @@
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        img{
+            mix-blend-mode: multiply;
+            width: 150px;
+            height: 150px;
+            margin-top: -90px;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 70%;
+            overflow-y: auto;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .myform label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        .myform input[type="text"],
+        .myform input[type="email"],
+        .myform textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .myform textarea {
+            height: 100px;
+        }
+        .myform input[type="submit"] {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            text-transform: capitalize;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .myform input[type="submit"]:hover {
+            background-color: #218838;
+        }
+        .check-empty-popup {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            width: 35%;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            display: none;
+            z-index: 1000;
+            animation: show-popup 0.5s ease forwards;
+
+        }
+        .check-empty-popup p {
+            margin: 10px 0;
+        }
+        .check-empty-popup h2{
+            margin-bottom: 15px;
+            color: #333;
+        }
+        .check-empty-popup button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .check-empty-popup button:hover {
+            background-color: #0056b3;
+        }
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(4px);
+            display: none;
+            z-index: 999;
+        }
+        @keyframes show-popup {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+        @media (max-width: 600px) {
+            .container {
+                width: 90%;
+                top: 45%;
+                transform: translate(-50%, -50%);
+            }
+            .check-empty-popup {
+                width: 70%;
+                top: 43%;
+                transform: translate(-50%, -50%);
+            }
+        }
